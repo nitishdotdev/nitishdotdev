@@ -15,7 +15,7 @@ Based in Delhi, India.
 | Project | Description | Links |
 | --- | --- | --- |
 | **StudyKarle** | An academic resource platform for engineering students, with organized notes, previous-year questions, assignments, lab files and semester-wise study materials. | [Website](https://www.studykarle.me/) · [Source](https://github.com/nitishdotdev/StudyKarle) |
-| **CampusBus** | A campus transportation platform with scheduled departures, assigned-vehicle GPS tracking, driver trip operations and campus dispatch. In ongoing development. | [Source](https://github.com/nitishdotdev/CampusBus) |
+| **CampusBus** | A multi-college transport web app. Students check their bus’s latest location, next stop and estimated arrival; drivers and college teams manage trips and routes. The public demo uses simulated trips. | [Website](https://mycampusbus.vercel.app/) · [Try the demo](https://mycampusbus.vercel.app/demo) · [Source](https://github.com/nitishdotdev/campus-bus) |
 | **StudyCanvas** | A browser-based digital note-taking and drawing application designed around a bagless student experience, with local saving and PDF export. | [Website](https://www.studycanvas.me/) · [Source](https://github.com/nitishdotdev/rkgit-hackwarts-StudyCanvas) |
 
 ### Other projects
